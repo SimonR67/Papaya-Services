@@ -20,8 +20,8 @@ ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://www.papaya-services.com"
 GROUPS = {
     "services": {"services.html", "bookkeeping.html", "accounting-reporting.html", "admin-support.html", "business-support.html",
-                 "for-accountancy-practices.html", "for-businesses.html"},
-    "why": {"why-papaya.html", "how-it-works.html", "engagement-models.html", "locations.html", "security.html"},
+                 "for-accountancy-practices.html", "for-businesses.html", "how-it-works.html", "engagement-models.html",
+                 "locations.html", "security.html"},
 }
 NO_INDEX = {"404.html"}
 
